@@ -1,0 +1,48 @@
+name: tes
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Siapkan Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Instal paket
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+
+      - name: Jalankan tes
+        run: python tests/test_motion.py
+
+      - name: Periksa semua contoh
+        run: |
+          for f in examples/*.motion; do
+            echo "== $f"
+            python -m motion check "$f"
+          done
+
+      - name: Render satu GIF sebagai bukti
+        run: |
+          python -m motion gif examples/01_halo.motion -o /tmp/uji.gif
+          test -s /tmp/uji.gif
+          ls -la /tmp/uji.gif
+
+      - name: Pastikan CLI terpasang
+        run: motion-script --version

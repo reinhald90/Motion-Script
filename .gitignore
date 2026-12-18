@@ -1,11 +1,14 @@
 __pycache__/
 *.pyc
 *.pyo
-out/
-*.gif
-*.mp4
-*.png
-!logo.png
+
+# hasil render (bukan aset repo)
+/out/
+/*.gif
+/*.mp4
+/*.png
+/*.svg
+
 .venv/
 venv/
 dist/

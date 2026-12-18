@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="judul desc">
+  <title id="judul">Motion Script v1.1.0 — bahasa animasi</title>
+  <desc id="desc">Banner gelap: judul Motion Script berwarna gradien, tagline bahasa animasi, tiga lencana (MIT, Python 3.10+, tanpa dependensi), dan panel kode contoh berisi adegan, pipe, serta match.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="0.55" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#121a33"/>
+    </linearGradient>
+
+    <radialGradient id="glowSian" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowMerah" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ec4899" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="teksGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <linearGradient id="bingkai" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="kartu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1428"/>
+      <stop offset="1" stop-color="#0a0f1e"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="potongKartu">
+      <rect x="628" y="56" width="508" height="308" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- latar -->
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)" opacity="0.45"/>
+  <circle cx="230" cy="70" r="330" fill="url(#glowSian)"/>
+  <circle cx="1020" cy="395" r="300" fill="url(#glowMerah)"/>
+
+  <!-- cincin dekoratif -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.10">
+    <circle cx="150" cy="330" r="150"/>
+    <circle cx="150" cy="330" r="110"/>
+  </g>
+
+  <!-- bingkai -->
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="26" fill="none" stroke="url(#bingkai)" stroke-width="2.5"/>
+
+  <!-- ================= kolom kiri ================= -->
+  <g font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',sans-serif">
+    <!-- lencana versi -->
+    <rect x="64" y="62" width="106" height="32" rx="16" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="117" y="83" text-anchor="middle"
+          font-family="ui-monospace,'JetBrains Mono','SF Mono',Menlo,Consolas,monospace"
+          font-size="13.5" font-weight="600" fill="#6ee7ff" letter-spacing="0.8">v1.1.0</text>
+
+    <!-- judul -->
+    <text x="62" y="180" font-size="82" font-weight="800" fill="#f1f5f9" letter-spacing="1.5">MOTION</text>
+    <text x="62" y="260" font-size="82" font-weight="800" fill="url(#teksGrad)" letter-spacing="1.5">SCRIPT</text>
+
+    <!-- tagline -->
+    <text x="64" y="303" font-size="18.5" fill="#94a3b8">Bahasa animasi — satu file teks,</text>
+    <text x="64" y="330" font-size="18.5" fill="#94a3b8">langsung jadi gambar bergerak.</text>
+
+    <!-- lencana -->
+    <g font-family="ui-monospace,'JetBrains Mono','SF Mono',Menlo,Consolas,monospace"
+       font-size="12.5" fill="#93a4bd" letter-spacing="0.4">
+      <rect x="64" y="352" width="66" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.2"/>
+      <text x="97" y="371" text-anchor="middle">MIT</text>
+
+      <rect x="142" y="352" width="140" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.2"/>
+      <text x="212" y="371" text-anchor="middle">Python 3.10+</text>
+
+      <rect x="294" y="352" width="172" height="28" rx="14" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.2"/>
+      <text x="380" y="371" text-anchor="middle">tanpa dependensi</text>
+    </g>
+  </g>
+
+  <!-- ================= kartu kode ================= -->
+  <g>
+    <rect x="628" y="56" width="508" height="308" rx="16" fill="url(#kartu)" stroke="#1e3a5f" stroke-width="1.5"/>
+    <g clip-path="url(#potongKartu)">
+      <!-- pita gradien tipis di kiri kartu -->
+      <rect x="628" y="56" width="4" height="308" fill="url(#teksGrad)" opacity="0.85"/>
+      <!-- kilau bergerak -->
+      <rect x="628" y="56" width="120" height="308" fill="#38bdf8" opacity="0.03">
+        <animate attributeName="x" values="628;1036;628" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- titik jendela -->
+    <circle cx="654" cy="82" r="5" fill="#f87171" opacity="0.85"/>
+    <circle cx="674" cy="82" r="5" fill="#facc15" opacity="0.85"/>
+    <circle cx="694" cy="82" r="5" fill="#34d399" opacity="0.85"/>
+    <text x="1120" y="87" text-anchor="end"
+          font-family="ui-monospace,'JetBrains Mono','SF Mono',Menlo,Consolas,monospace"
+          font-size="11.5" fill="#475569">timeline.motion</text>
+    <line x1="628" y1="102" x2="1136" y2="102" stroke="#16233b" stroke-width="1.5"/>
+
+    <g font-family="ui-monospace,'JetBrains Mono','SF Mono',Menlo,Consolas,monospace"
+       font-size="15" xml:space="preserve">
+      <!-- 1 -->
+      <text x="654" y="138">
+        <tspan fill="#6ee7ff">adegan</tspan><tspan fill="#64748b">(</tspan><tspan fill="#facc15">1200</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">420</tspan><tspan fill="#64748b">, latar = </tspan><tspan fill="#86efac">"#0b1020"</tspan><tspan fill="#64748b">)</tspan>
+      </text>
+      <!-- 2 -->
+      <text x="654" y="190">
+        <tspan fill="#f472b6">let </tspan><tspan fill="#e2e8f0">bola</tspan><tspan fill="#64748b"> = </tspan><tspan fill="#6ee7ff">lingkaran</tspan><tspan fill="#64748b">(</tspan><tspan fill="#facc15">80</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">210</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">28</tspan><tspan fill="#64748b">)</tspan>
+      </text>
+      <!-- 3 -->
+      <text x="654" y="216">
+        <tspan fill="#f472b6">let </tspan><tspan fill="#e2e8f0">target</tspan><tspan fill="#64748b"> = </tspan><tspan fill="#facc15">1050</tspan>
+      </text>
+      <!-- 4 -->
+      <text x="654" y="268">
+        <tspan fill="#e2e8f0">bola</tspan><tspan fill="#64748b">.</tspan><tspan fill="#6ee7ff">pindah</tspan><tspan fill="#64748b">(</tspan><tspan fill="#e2e8f0">target</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">210</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">1.6</tspan><tspan fill="#64748b">, </tspan><tspan fill="#86efac">"easeInOut"</tspan><tspan fill="#64748b">)</tspan>
+      </text>
+      <!-- 5 -->
+      <text x="654" y="294">
+        <tspan fill="#e2e8f0">bola</tspan><tspan fill="#64748b">.</tspan><tspan fill="#6ee7ff">pantul</tspan><tspan fill="#64748b">(</tspan><tspan fill="#facc15">0.6</tspan><tspan fill="#64748b">, </tspan><tspan fill="#facc15">2</tspan><tspan fill="#64748b">).</tspan><tspan fill="#6ee7ff">cahaya</tspan><tspan fill="#64748b">(</tspan><tspan fill="#facc15">22</tspan><tspan fill="#64748b">)</tspan>
+      </text>
+      <!-- 6 -->
+      <text x="654" y="346">
+        <tspan fill="#f472b6">match </tspan><tspan fill="#e2e8f0">target</tspan><tspan fill="#64748b"> { </tspan><tspan fill="#facc15">1050</tspan> <tspan fill="#f472b6">-&gt;</tspan> <tspan fill="#e2e8f0">bola</tspan><tspan fill="#64748b">.</tspan><tspan fill="#6ee7ff">denyut</tspan><tspan fill="#64748b">() }</tspan>
+      </text>
+
+      <!-- kursor berkedip di baris terakhir -->
+      <rect x="1052" y="333" width="2" height="18" fill="#6ee7ff">
+        <animate attributeName="opacity" values="1;0;1" dur="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- lintasan + titik bergerak menggambarkan animasi -->
+    <path d="M660 390 C 810 372, 962 372, 1104 390" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4 7" stroke-opacity="0.55"/>
+    <circle r="5" fill="#6ee7ff">
+      <animateMotion dur="4s" repeatCount="indefinite"
+                     path="M660 390 C 810 372, 962 372, 1104 390"/>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

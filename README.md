@@ -1,3 +1,18 @@
+<div align="center">
+
+<img src="docs/img/banner.svg" alt="Motion Script v1.1.0 — bahasa animasi: satu file teks, langsung jadi gambar bergerak" width="100%">
+
+<br>
+
+[![Lisensi MIT](https://img.shields.io/badge/lisensi-MIT-38bdf8?style=flat-square)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-8b5cf6?style=flat-square)](https://www.python.org/)
+[![Tanpa dependensi](https://img.shields.io/badge/dependensi-0-ec4899?style=flat-square)](pyproject.toml)
+[![Tes](https://img.shields.io/badge/tes-39%20lulus-34d399?style=flat-square)](tests/test_motion.py)
+
+[![tes](https://github.com/reinhald90/Motion-Script/actions/workflows/tes.yml/badge.svg)](https://github.com/reinhald90/Motion-Script/actions/workflows/tes.yml)
+
+</div>
+
 # Motion Script
 
 Bahasa pemrograman untuk animasi. Satu file teks, langsung jadi gambar bergerak.
@@ -37,6 +52,23 @@ Hasilnya `halo.gif`. Buka di image viewer mana pun, atau langsung:
 ```bash
 python3 -m motion live halo.motion     # pratinjau di browser
 ```
+
+<div align="center">
+<img src="docs/img/demo.gif" alt="Animasi contoh 04_timeline.motion: enum, match, timeline paralel dan seri" width="640">
+<br>
+<sub>Dihasilkan oleh <code>examples/04_timeline.motion</code></sub>
+</div>
+
+## Instalasi opsional
+
+Kalau ingin perintah `motion-script` tersedia di seluruh sistem:
+
+```bash
+python -m pip install .
+motion-script --version     # Motion Script 1.1.0
+```
+
+Tanpa instalasi pun tetap bisa dipakai lewat `python3 -m motion` dari folder repo.
 
 ## Perintah
 

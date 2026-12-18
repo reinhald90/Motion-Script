@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motion-script"
+version = "1.1.0"
+description = "Bahasa animasi: satu file teks, langsung jadi SVG, PNG, GIF, atau MP4"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "reinhald90" }]
+keywords = ["animation", "dsl", "svg", "gif", "motion", "language"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/reinhald90/Motion-Script"
+Documentation = "https://github.com/reinhald90/Motion-Script/blob/main/docs/MOTION_SCRIPT.md"
+Issues = "https://github.com/reinhald90/Motion-Script/issues"
+
+[project.scripts]
+motion-script = "motion.cli:main"
+
+[tool.setuptools]
+packages = ["motion"]
