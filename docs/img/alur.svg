@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="jDesc">
+  <title id="j">Alur kerja Motion Script</title>
+  <desc id="jDesc">Berkas .motion melewati lexer, parser, interpreter, dan scene, lalu dirender menjadi SVG, PNG, GIF, atau MP4.</desc>
+
+  <defs>
+    <linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="1" stop-color="#101830"/>
+    </linearGradient>
+
+    <linearGradient id="aGaris" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="aKotak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131c33"/>
+      <stop offset="1" stop-color="#0c1324"/>
+    </linearGradient>
+
+    <linearGradient id="aAksen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <pattern id="aGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L0 0 0 30" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.4"/>
+    </pattern>
+
+    <marker id="aPanah" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" fill-opacity="0.75"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#aBg)"/>
+  <rect width="1200" height="360" fill="url(#aGrid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="18" fill="none" stroke="url(#aGaris)" stroke-width="2"/>
+
+  <text x="48" y="52" font-family="'Inter','Segoe UI',system-ui,sans-serif"
+        font-size="19" font-weight="700" fill="#e2e8f0" letter-spacing="0.6">ALUR KERJA</text>
+  <text x="48" y="76" font-family="'Inter','Segoe UI',system-ui,sans-serif"
+        font-size="13.5" fill="#64748b">dari berkas teks sampai berkas gambar — semua di satu proses Python</text>
+
+  <!-- ================= kotak tahap ================= -->
+  <g font-family="'Inter','Segoe UI',system-ui,sans-serif" text-anchor="middle">
+
+    <!-- 1 sumber -->
+    <g>
+      <rect x="48" y="112" width="150" height="92" rx="12" fill="url(#aKotak)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.6"/>
+      <text x="123" y="150" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace"
+            font-size="17" font-weight="700" fill="#6ee7ff">.motion</text>
+      <text x="123" y="174" font-size="12.5" fill="#7f8ea6">berkas sumber</text>
+      <text x="123" y="194" font-size="11.5" fill="#475569">teks biasa</text>
+    </g>
+
+    <!-- panah -->
+    <line x1="202" y1="158" x2="238" y2="158" stroke="#38bdf8" stroke-opacity="0.5"
+          stroke-width="1.8" marker-end="url(#aPanah)"/>
+
+    <!-- 2 lexer -->
+    <g>
+      <rect x="242" y="112" width="150" height="92" rx="12" fill="url(#aKotak)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <text x="317" y="150" font-size="16" font-weight="700" fill="#dbe6f5">Lexer</text>
+      <text x="317" y="172" font-size="12" fill="#7f8ea6">teks → token</text>
+      <text x="317" y="192" font-family="ui-monospace,Menlo,monospace"
+            font-size="11" fill="#475569">angka, teks, op</text>
+    </g>
+
+    <line x1="396" y1="158" x2="432" y2="158" stroke="#38bdf8" stroke-opacity="0.5"
+          stroke-width="1.8" marker-end="url(#aPanah)"/>
+
+    <!-- 3 parser -->
+    <g>
+      <rect x="436" y="112" width="150" height="92" rx="12" fill="url(#aKotak)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <text x="511" y="150" font-size="16" font-weight="700" fill="#dbe6f5">Parser</text>
+      <text x="511" y="172" font-size="12" fill="#7f8ea6">token → AST</text>
+      <text x="511" y="192" font-family="ui-monospace,Menlo,monospace"
+            font-size="11" fill="#475569">pohon sintaks</text>
+    </g>
+
+    <line x1="590" y1="158" x2="626" y2="158" stroke="#38bdf8" stroke-opacity="0.5"
+          stroke-width="1.8" marker-end="url(#aPanah)"/>
+
+    <!-- 4 interpreter -->
+    <g>
+      <rect x="630" y="112" width="150" height="92" rx="12" fill="url(#aKotak)" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.6"/>
+      <text x="705" y="150" font-size="16" font-weight="700" fill="#dbe6f5">Interpreter</text>
+      <text x="705" y="172" font-size="12" fill="#7f8ea6">AST → aksi</text>
+      <text x="705" y="192" font-size="11.5" fill="#a78bfa">scope · easing · waktu</text>
+    </g>
+
+    <line x1="784" y1="158" x2="820" y2="158" stroke="#8b5cf6" stroke-opacity="0.55"
+          stroke-width="1.8" marker-end="url(#aPanah)"/>
+
+    <!-- 5 scene -->
+    <g>
+      <rect x="824" y="112" width="150" height="92" rx="12" fill="url(#aKotak)" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.6"/>
+      <text x="899" y="150" font-size="16" font-weight="700" fill="#dbe6f5">Scene</text>
+      <text x="899" y="172" font-size="12" fill="#7f8ea6">elemen + keyframe</text>
+      <text x="899" y="192" font-size="11.5" fill="#a78bfa">timeline &amp; easing</text>
+    </g>
+
+    <line x1="978" y1="158" x2="1014" y2="158" stroke="#ec4899" stroke-opacity="0.6"
+          stroke-width="1.8" marker-end="url(#aPanah)"/>
+
+    <!-- 6 render -->
+    <g>
+      <rect x="1018" y="112" width="138" height="92" rx="12" fill="url(#aKotak)" stroke="#ec4899" stroke-opacity="0.6" stroke-width="1.6"/>
+      <text x="1087" y="150" font-size="16" font-weight="700" fill="#f7d5e6">Renderer</text>
+      <text x="1087" y="172" font-size="12" fill="#7f8ea6">scene → piksel</text>
+      <text x="1087" y="192" font-size="11.5" fill="#f472b6">raster sendiri</text>
+    </g>
+  </g>
+
+  <!-- ================= keluaran ================= -->
+  <path d="M1087 208 L1087 236" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1.6"/>
+  <path d="M300 236 L1087 236" stroke="#ec4899" stroke-opacity="0.45" stroke-width="1.6"/>
+  <g stroke="#ec4899" stroke-opacity="0.45" stroke-width="1.6">
+    <path d="M300 236 L300 262" marker-end="url(#aPanah)"/>
+    <path d="M562 236 L562 262" marker-end="url(#aPanah)"/>
+    <path d="M824 236 L824 262" marker-end="url(#aPanah)"/>
+    <path d="M1087 236 L1087 262" marker-end="url(#aPanah)"/>
+  </g>
+
+  <g font-family="ui-monospace,'JetBrains Mono',Menlo,monospace"
+     font-size="13.5" font-weight="600" text-anchor="middle" letter-spacing="0.5">
+    <rect x="243" y="266" width="114" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.3"/>
+    <text x="300" y="291" fill="#6ee7ff">SVG</text>
+
+    <rect x="505" y="266" width="114" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.3"/>
+    <text x="562" y="291" fill="#34d399">PNG</text>
+
+    <rect x="767" y="266" width="114" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.3"/>
+    <text x="824" y="291" fill="#facc15">GIF</text>
+
+    <rect x="1030" y="266" width="114" height="38" rx="10" fill="#0f172a" stroke="#1e3a5f" stroke-width="1.3"/>
+    <text x="1087" y="291" fill="#f472b6">MP4</text>
+  </g>
+
+  <text x="600" y="336" text-anchor="middle"
+        font-family="'Inter','Segoe UI',system-ui,sans-serif"
+        font-size="12.5" fill="#475569">tanpa dependensi biner · raster, GIF, dan video ditulis sendiri</text>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="fT fD">
+  <title id="fT">Fitur bahasa Motion Script v1.1.0</title>
+  <desc id="fD">Enam kartu fitur: pencocokan pola, enum, operator pipe, timeline paralel dan seri, pustaka efek dengan 26 easing, serta tanpa dependensi.</desc>
+
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="1" stop-color="#0e1526"/>
+    </linearGradient>
+
+    <linearGradient id="fKartu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131c33"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+
+    <linearGradient id="fGarisAtas" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#ec4899" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <linearGradient id="fTeks" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+
+    <pattern id="fGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L0 0 0 30" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="470" fill="url(#fBg)"/>
+  <rect width="1200" height="470" fill="url(#fGrid)"/>
+  <rect x="1" y="1" width="1198" height="468" rx="20" fill="none"
+        stroke="url(#fGarisAtas)" stroke-width="2"/>
+
+  <!-- judul -->
+  <text x="600" y="58" text-anchor="middle"
+        font-family="'Inter','Segoe UI',system-ui,sans-serif"
+        font-size="24" font-weight="800" fill="url(#fTeks)" letter-spacing="1.2">FITUR BAHASA</text>
+  <text x="600" y="82" text-anchor="middle"
+        font-family="'Inter','Segoe UI',system-ui,sans-serif"
+        font-size="13" fill="#64748b">yang membuat menulis animasi terasa seperti menulis kode biasa</text>
+
+  <g font-family="'Inter','Segoe UI',system-ui,sans-serif">
+
+    <!-- ============ 1. match ============ -->
+    <g>
+      <rect x="40" y="104" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="40" y="104" width="360" height="3" rx="1.5" fill="#38bdf8" opacity="0.8"/>
+      <circle cx="70" cy="140" r="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="70" y="145" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#6ee7ff">01</text>
+      <text x="94" y="146" font-size="16.5" font-weight="700" fill="#e2e8f0">match &amp; pola</text>
+
+      <text x="62" y="178" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">wildcard · literal · rentang</text>
+      <text x="62" y="199" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">daftar [a, ..sisa] · objek</text>
+      <text x="62" y="220" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">varian enum · guard if</text>
+      <text x="62" y="245" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">9 jenis pola</text>
+    </g>
+
+    <!-- ============ 2. enum ============ -->
+    <g>
+      <rect x="420" y="104" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="420" y="104" width="360" height="3" rx="1.5" fill="#8b5cf6" opacity="0.8"/>
+      <circle cx="450" cy="140" r="13" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="450" y="145" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#a78bfa">02</text>
+      <text x="474" y="146" font-size="16.5" font-weight="700" fill="#e2e8f0">enum</text>
+
+      <text x="442" y="178" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">varian polos &amp; ber-field</text>
+      <text x="442" y="199" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">Bentuk.Segi(4)</text>
+      <text x="442" y="220" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">.variant · .fields · .data</text>
+      <text x="442" y="245" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">aman dipakai di match</text>
+    </g>
+
+    <!-- ============ 3. pipe ============ -->
+    <g>
+      <rect x="800" y="104" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="800" y="104" width="360" height="3" rx="1.5" fill="#ec4899" opacity="0.8"/>
+      <circle cx="830" cy="140" r="13" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="830" y="145" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#f472b6">03</text>
+      <text x="854" y="146" font-size="16.5" font-weight="700" fill="#e2e8f0">operator pipe</text>
+
+      <text x="822" y="182" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">21 |&gt; ganda  →  42</text>
+      <text x="822" y="203" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">bisa dirantai</text>
+      <text x="822" y="224" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">_ untuk posisi argumen</text>
+      <text x="822" y="245" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">presedensi seperti F#</text>
+    </g>
+
+    <!-- ============ 4. timeline ============ -->
+    <g>
+      <rect x="40" y="280" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="40" y="280" width="360" height="3" rx="1.5" fill="#38bdf8" opacity="0.8"/>
+      <circle cx="70" cy="316" r="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="70" y="321" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#6ee7ff">04</text>
+      <text x="94" y="322" font-size="16.5" font-weight="700" fill="#e2e8f0">timeline</text>
+
+      <text x="62" y="354" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">paralel { } — mulai bersama</text>
+      <text x="62" y="375" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">seri { } — berurutan</text>
+      <text x="62" y="396" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">2 × 1 detik = 1 atau 2 detik</text>
+      <text x="62" y="421" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">eksplisit, tidak menebak</text>
+    </g>
+
+    <!-- ============ 5. efek ============ -->
+    <g>
+      <rect x="420" y="280" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="420" y="280" width="360" height="3" rx="1.5" fill="#8b5cf6" opacity="0.8"/>
+      <circle cx="450" cy="316" r="13" fill="#0f172a" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="450" y="321" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#a78bfa">05</text>
+      <text x="474" y="322" font-size="16.5" font-weight="700" fill="#e2e8f0">efek siap pakai</text>
+
+      <text x="442" y="354" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">pindah · pudar · muncul</text>
+      <text x="442" y="375" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">pantul · denyut · getir</text>
+      <text x="442" y="396" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">cahaya · tulis_ulang</text>
+      <text x="442" y="421" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">26 kurva easing</text>
+    </g>
+
+    <!-- ============ 6. nol dependensi ============ -->
+    <g>
+      <rect x="800" y="280" width="360" height="156" rx="14" fill="url(#fKartu)" stroke="#1e3a5f" stroke-width="1.4"/>
+      <rect x="800" y="280" width="360" height="3" rx="1.5" fill="#ec4899" opacity="0.8"/>
+      <circle cx="830" cy="316" r="13" fill="#0f172a" stroke="#ec4899" stroke-opacity="0.6" stroke-width="1.3"/>
+      <text x="830" y="321" text-anchor="middle"
+            font-family="ui-monospace,Menlo,monospace" font-size="12" font-weight="700" fill="#f472b6">06</text>
+      <text x="854" y="322" font-size="16.5" font-weight="700" fill="#e2e8f0">tanpa dependensi</text>
+
+      <text x="822" y="354" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">raster &amp; GIF ditulis sendiri</text>
+      <text x="822" y="375" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">hanya Python 3.10+</text>
+      <text x="822" y="396" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="12.5" fill="#7f8ea6">SVG · PNG · GIF · MP4</text>
+      <text x="822" y="421" font-family="ui-monospace,'JetBrains Mono',Menlo,monospace" font-size="11.5" fill="#34d399">39 tes, 3 versi Python</text>
+    </g>
+  </g>
+</svg>
